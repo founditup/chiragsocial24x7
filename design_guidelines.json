@@ -1,0 +1,209 @@
+{
+  "app_name": "QuitBuddy",
+  "personality": "4 Tactile / Playful LIGHT (fused with 1 iOS-Native Clean glassmorphism and premium spacing)",
+  "personality_one_liner": "A supportive, playful, and deeply empathetic companion that makes recovery feel like an achievable, premium journey rather than a clinical chore.",
+  "color": {
+    "surface": "#FFFFFF",
+    "onSurface": "#0F172A",
+    "surfaceSecondary": "#F8FAFC",
+    "onSurfaceSecondary": "#1E293B",
+    "surfaceTertiary": "#F1F5F9",
+    "onSurfaceTertiary": "#334155",
+    "surfaceInverse": "#0F172A",
+    "onSurfaceInverse": "#FFFFFF",
+    "brand": "#22C55E",
+    "brandPrimary": "#22C55E",
+    "onBrandPrimary": "#FFFFFF",
+    "brandSecondary": "#38BDF8",
+    "onBrandSecondary": "#0F172A",
+    "brandTertiary": "#F97316",
+    "onBrandTertiary": "#FFFFFF",
+    "success": "#10B981",
+    "onSuccess": "#FFFFFF",
+    "warning": "#F59E0B",
+    "onWarning": "#FFFFFF",
+    "error": "#EF4444",
+    "onError": "#FFFFFF",
+    "info": "#06B6D4",
+    "onInfo": "#FFFFFF",
+    "border": "#E2E8F0",
+    "borderStrong": "#CBD5E1",
+    "divider": "#F1F5F9"
+  },
+  "typography": {
+    "displayFontFamily": "Plus Jakarta Sans",
+    "textFontFamily": "Plus Jakarta Sans",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Use generous padding around content. Prevent elements from feeling cramped. Rely on whitespace before borders for separation.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "pill": 999
+  },
+  "shadow_tier": 2,
+  "navigation": "bottom_tabs",
+  "icon_set": "Phosphor",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Apply to Bottom tab bar, sticky headers over scrolling content, floating actions.",
+      "Use for the Panic Button / SOS overlay screens to provide a calming, deep aesthetic.",
+      "Apply over brand-tinted or photo backdrops for featured cards."
+    ],
+    "dont's": [
+      "Do not use on regular list rows or form inputs.",
+      "Do not blur dense body text regions."
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Auth",
+      "purpose": "Warm, encouraging entry point with buddy mascot greeting the user.",
+      "states": {
+        "loading": "Spinner centered on a calm gradient",
+        "empty": "N/A",
+        "error": "Soft red warning banner at the top, clear Retry button."
+      },
+      "layout": "Hero image/illustration of Buddy the Fox, large friendly typography, clear stacked primary buttons for 'Get Started' and 'I already have an account', plus a subtle 'Continue as Guest' link."
+    },
+    {
+      "name": "Onboarding Wizard",
+      "purpose": "Collect user data (age, addiction type, counts) without feeling like a clinical form.",
+      "states": {
+        "loading": "Skeleton of the form fields",
+        "empty": "N/A",
+        "error": "Inline validation with friendly error messages."
+      },
+      "layout": "One question per screen, big playful selectable cards/pills for choices, sticky 'Next' button at the bottom above safe area, progress bar at the top."
+    },
+    {
+      "name": "Home Dashboard",
+      "purpose": "Primary view showing current streak, progress, and quick actions.",
+      "states": {
+        "loading": "Skeleton bento grid",
+        "empty": "Buddy mascot encouraging the user to start their first streak.",
+        "error": "Error message with retry button to fetch stats."
+      },
+      "layout": "Bento Grid Layout: Giant hero streak counter at the top (days/hrs/min/sec in orange/brandTertiary). Interactive progress rings. Tappable tiles for Mood, Money Saved, and Daily Quote. Floating Action Button (FAB) for the Panic Button/SOS."
+    },
+    {
+      "name": "Panic Button (SOS) / Meditation",
+      "purpose": "Immediate access to a 60-second de-escalation breathing exercise.",
+      "states": {
+        "loading": "Instant load, no loading state to prevent anxiety",
+        "empty": "N/A",
+        "error": "N/A"
+      },
+      "layout": "Dark mode forced interface. A large, soft pulsing organic shape centered on screen that expands and contracts. Minimal text ('Breathe In', 'Hold', 'Release'). No other navigation visible during the 60s exercise."
+    },
+    {
+      "name": "Health Recovery Timeline",
+      "purpose": "Visualize the physiological milestones of recovery to keep motivation high.",
+      "states": {
+        "loading": "Skeleton vertical timeline",
+        "empty": "Illustration of the journey starting.",
+        "error": "Retry fetching timeline data."
+      },
+      "layout": "Vertical timeline with latest achieved progress on top. Explicit time windows (e.g., '30 days clean'). Achieved milestones are colored (Emerald Green), future ones are faded/locked. Motivational text snippets on each card."
+    },
+    {
+      "name": "AI Quit Coach",
+      "purpose": "A supportive chat interface simulating a conversation with Buddy.",
+      "states": {
+        "loading": "Typing indicator...",
+        "empty": "Buddy waving with 'How are you feeling today?' prompt.",
+        "error": "Message failed to send, tap to retry."
+      },
+      "layout": "Chat interface. Chat bubbles with rounded corners (pill-like for short texts), soft green for user, white/gray for AI. Sticky input field with glassmorphism at the bottom."
+    },
+    {
+      "name": "Craving Tracker & Journal",
+      "purpose": "Log triggers, emotions, and visualize mood over time.",
+      "states": {
+        "loading": "Skeleton charts",
+        "empty": "Empty state illustration of a notebook: 'No cravings logged today. Great job!'",
+        "error": "Retry fetching logs."
+      },
+      "layout": "Top half: Interactive charts (bar/line) showing mood trends. Bottom half: List of logged cravings/entries. Sticky 'Log Craving' button at the bottom."
+    },
+    {
+      "name": "Money Saved Goals",
+      "purpose": "Gamify savings by linking them to real-world rewards.",
+      "states": {
+        "loading": "Skeleton goal cards",
+        "empty": "Prompt to 'Set your first reward goal!'",
+        "error": "Retry fetching goals."
+      },
+      "layout": "Grid of reward cards (e.g., Bike, Laptop) with horizontal progress bars underneath each showing how close the user is based on money saved."
+    },
+    {
+      "name": "Friend Feed & Social",
+      "purpose": "Community support, 1:1 chats, and shared milestones.",
+      "states": {
+        "loading": "Skeleton feed posts",
+        "empty": "Empty state illustration: 'Invite friends to build your support squad!'",
+        "error": "Retry fetching feed."
+      },
+      "layout": "Toggle at top for 'Feed' / 'Chats'. Feed items are playful cards showing milestones ('Alex just hit 30 days!') with like/comment buttons. Chat list uses standard list rows with avatar."
+    }
+  ],
+  "images": {
+    "hero_mascot": {
+      "url": "https://images.unsplash.com/photo-1743307478164-7895b7eaaeee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxjdXRlJTIwZm94JTIwbWFzY290JTIwM2QlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzg0MDQzMDYzfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Buddy the fox mascot 3d illustration"
+    },
+    "meditation_bg": {
+      "url": "https://images.unsplash.com/photo-1557683316-973673baf926?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxjYWxtaW5nJTIwZ3JhZGllbnQlMjBhdXJhJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3ODI1MzQxNjV8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Calming blue gradient aura for meditation"
+    },
+    "achievement_badge": {
+      "url": "https://images.unsplash.com/photo-1621857387607-3511f7cb033a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwyfHxnb2xkJTIwdHJvcGh5JTIwYmFkZ2UlMjBhY2hpZXZlbWVudCUyMDNkfGVufDB8fHx8MTc4Mjk2MjUxNXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Gold trophy badge for milestone achievements"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Follow the Tactile/Playful LIGHT personality for the majority of the app (white/slate backgrounds, bright Emerald Green and Sky Blue accents, heavily rounded corners with md/lg/pill radii).",
+    "Integrate the 'Panic Button / SOS' as a massive floating action or highly visible element on the Dashboard. When activated, force a dark-mode 60-second breathing visualizer without navigation to prevent cognitive overload.",
+    "Use Bento Grid layouts on the Home Dashboard with a giant prominent streak counter.",
+    "The Health Recovery Timeline should be a vertical layout with the latest achievements at the top, showing clear time-bound labels.",
+    "Ensure 'Plus Jakarta Sans' is used for all typography to maintain a premium, Apple-Health-like interface while keeping it approachable.",
+    "Implement glassmorphism on the bottom tab bar and sticky headers to give it that premium iOS feel, using expo-glass-effect or expo-blur.",
+    "NEVER use Indigo, Purple, or Violet. The allowed blue is specifically Sky Blue (#38BDF8) as requested by the user, and the orange is for streaks."
+  ],
+  "haptics": {
+    "primary_button_press": "impactLight",
+    "streak_increment": "notificationSuccess",
+    "tab_change": "selection",
+    "panic_button_press": "impactHeavy",
+    "breathing_inhale_exhale_transition": "impactLight"
+  }
+}

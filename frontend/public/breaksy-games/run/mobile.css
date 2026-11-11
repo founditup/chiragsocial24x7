@@ -1,0 +1,26 @@
+html,
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 420px) {
+  header,
+  #hud {
+    left: 12px;
+    right: 12px;
+  }
+
+  .sheet {
+    width: calc(100% - 24px);
+  }
+
+  #controls {
+    gap: 7px;
+  }
+
+  #controls button {
+    width: 48px;
+    min-height: 48px;
+  }
+}

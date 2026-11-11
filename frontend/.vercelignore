@@ -1,0 +1,10 @@
+node_modules
+.git
+.expo
+.metro-cache
+builds
+dist
+web-build
+*.apk
+*.aab
+.env*

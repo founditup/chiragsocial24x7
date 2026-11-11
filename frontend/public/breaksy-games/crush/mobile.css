@@ -1,0 +1,41 @@
+html {
+  min-width: 280px;
+  min-height: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  min-width: 280px;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  min-height: 44px;
+}
+
+@media (max-width: 420px) {
+  #app {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .scene,
+  .journey {
+    margin-left: -12px;
+    margin-right: -12px;
+  }
+
+  .board {
+    gap: 2px;
+  }
+
+  .board-shell {
+    padding: 3px;
+  }
+
+  .tile {
+    padding: 1px;
+  }
+}

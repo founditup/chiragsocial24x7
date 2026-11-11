@@ -1,0 +1,10 @@
+# Breaksy
+
+Breaksy is a private, local-first companion for people changing smoking, vaping, alcohol, phone, and related habits.
+
+## Primary resources
+- https://breaksy-1.vercel.app/: Product overview
+- https://breaksy-1.vercel.app/blog: Practical editorial guidance
+- https://breaksy-1.vercel.app/sitemap.xml: Complete public resource index
+
+Breaksy content is educational and does not replace professional medical care or emergency services.

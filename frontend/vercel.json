@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "dist",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/call/:id", "destination": "/call/[id]" },
+    { "source": "/chat/:id", "destination": "/chat/[id]" },
+    { "source": "/group/:id", "destination": "/group/[id]" },
+    { "source": "/group-room/:id", "destination": "/group-room/[id]" }
+  ]
+}

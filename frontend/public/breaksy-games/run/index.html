@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><base href="/breaksy-games/run/"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#39bceb"><title>Breaksy Run</title><link rel="stylesheet" href="./run.css"></head>
+<body>
+<canvas id="scene" aria-label="Breaksy Run, three lane city runner"></canvas>
+<header><div class="brand">BREAKSY <strong>RUN</strong></div><div class="top-actions"><button id="exit" class="icon" aria-label="Back to games" title="Back to games">&#8249;</button><button id="sound" class="icon" aria-label="Enable sound" title="Sound">&#9835;</button><button id="pause" class="icon" aria-label="Pause" title="Pause">&#10074;&#10074;</button></div></header>
+<div id="hud"><div class="score"><small>SCORE</small><b id="score">0</b></div><div class="coins"><span>&#9679;</span> <b id="coins">0</b></div><div class="world" id="world"></div><div class="chase"><span>CRAVING</span><i><em id="pressure"></em></i></div></div>
+<div id="powers" aria-live="polite"></div><div id="toast" role="status"></div>
+<section id="menu" class="sheet"><div class="eyebrow" id="evolution"></div><h1>Breaksy Run</h1><div class="selectors"><label>JOURNEY<select id="journey"><option value="smoking">Quit Smoking</option><option value="alcohol">Quit Alcohol</option><option value="vaping">Quit Vaping</option><option value="both">Quit Both</option></select></label><label>PACE<select id="mode"><option value="classic">Classic</option><option value="zen">Zen</option><option value="challenge">Challenge</option></select></label></div><div class="best">PERSONAL BEST <b id="best">0</b></div><button id="start" class="primary" disabled>Let's run <span>&#10140;</span></button></section>
+<section id="paused" class="sheet" hidden><div class="eyebrow">TAKE A BREATH</div><h1>Run paused</h1><button id="resume" class="primary">Keep running &#10140;</button><button id="finish" class="secondary">Finish run</button><button id="restart" class="secondary">Restart</button></section>
+<section id="result" class="sheet" hidden><div class="eyebrow" id="record">EVERY STEP COUNTS</div><h1 id="final-score">0</h1><p id="summary"></p><div class="best">PERSONAL BEST <b id="result-best">0</b></div><button id="replay" class="primary">Run again &#8635;</button><button id="change" class="secondary">Change journey</button></section>
+<nav id="controls" aria-label="Runner controls"><button aria-label="Move left" title="Left arrow" data-action="left">&#8592;</button><button aria-label="Jump" title="Up arrow or Space" data-action="jump">&#8593;</button><button aria-label="Roll" title="Down arrow" data-action="roll">&#8595;</button><button aria-label="Move right" title="Right arrow" data-action="right">&#8594;</button></nav>
+<script type="module" src="./run.js"></script>
+</body></html>
